@@ -1,4 +1,3 @@
-import React, { useContext, useState } from "react";
 import { ProductContext } from "../Context";
 import { nanoid } from "nanoid";
 import { useNavigate } from "react-router-dom";
