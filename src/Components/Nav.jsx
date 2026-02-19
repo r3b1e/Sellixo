@@ -1,4 +1,3 @@
-import React, { useContext } from "react";
 import { ProductContext } from "../Context";
 import { Link } from "react-router-dom";
  function Nav(){
