@@ -1,5 +1,4 @@
 import { ProductContext } from "../Context";
-import { nanoid } from "nanoid";
 import { useNavigate, useParams } from "react-router-dom";
 import { toast } from "react-toastify";
 
