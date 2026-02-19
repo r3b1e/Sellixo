@@ -1,4 +1,3 @@
-import React, { useContext, useEffect, useState } from 'react';
 import { ProductContext } from '../Context';
 import {  Link, useNavigate, useParams } from 'react-router-dom';
 import { toast } from 'react-toastify';
