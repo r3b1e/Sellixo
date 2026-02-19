@@ -15,7 +15,7 @@ function Home(){
     // console.log(category)
     const [cate, setCate] = useState(null);
     const getproductscategory = async () => {
-      try{
+//       try{
           const {data} = await axios.get(`/category/${category}`)
           setCate(data);
           console.log(data);
