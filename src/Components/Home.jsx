@@ -1,4 +1,3 @@
-import React, { useContext, useEffect, useState } from "react";
 import Nav from "./Nav";
 import Details from "./Details";
 import { Link, useLocation } from "react-router-dom";
