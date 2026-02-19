@@ -1,4 +1,3 @@
-import React from 'react';
 import Home from './Components/Home';
 import Details from './Components/Details';
 import { Link, Route, Routes, useLocation } from 'react-router-dom';
